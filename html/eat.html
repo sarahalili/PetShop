@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PET & HOME | Eat</title>
+
+  <link rel="stylesheet" href="../css/eat.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+</head>
+
+<body>
+  <header class="menu-header">
+    <div class="menu-content">
+      <span class="menu-logo">PET & HOME</span>
+
+      <nav>
+        <ul class="menu-links">
+          <li><a href="home.html">Home</a></li>
+          <li class="active">Shop</li>
+          <li>About & Contact</li>
+        </ul>
+      </nav>
+
+      <div class="menu-actions">
+        <a href="login.html">Account</a>
+        <span>Cart (0)</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="eat-hero">
+      <div class="eat-hero-inner">
+        <p class="eat-breadcrumb">
+          <a href="home.html">Home</a> Eat</p>
+
+        <div class="eat-hero-text">
+          <h1>Eat</h1>
+          <p>
+            Thoughtful bowls and feeding essentials for everyday rituals.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="most-loved">
+      <div class="container">
+        <div class="eat-controls">
+          <div class="eat-filters">
+            <button type="button" class="filter-active">ALL</button>
+            <button type="button">BOWLS</button>
+            <button type="button">FEEDERS</button>
+            <button type="button">BOWL SETS</button>
+          </div>
+
+          <div class="eat-sort">
+            <label for="sort-eat-products">Sort by</label>
+
+            <select id="sort-eat-products" name="sort-eat-products">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: Low to high</option>
+              <option value="price-high">Price: High to low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="../images/eat-pow-bowl.jfif"
+              alt="Pink metal pet bowl with a white paw print"
+            >
+
+            <h3>Pink Paw Bowl</h3>
+            <p class="product-description">
+              A little colour for everyday meals
+            </p>
+            <p class="product-price">$25</p>
+
+            <button class="add-to-cart" type="button">
+              ADD TO CART
+            </button>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="../images/eat-food-feeder.jfif"
+              alt="Gravity pet food feeder with a clear storage container"
+            >
+
+            <h3>Gravity Food Feeder</h3>
+            <p class="product-description">
+              Easy feeding for everyday routines
+            </p>
+            <p class="product-price">$45</p>
+
+            <button class="add-to-cart" type="button">
+              ADD TO CART
+            </button>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="../images/eat-double-bowl.jfif"
+              alt="Two pink bowls on a raised black stand"
+            >
+
+            <h3>Raised Double Bowls</h3>
+            <p class="product-description">
+              A comfortable place for food and water
+            </p>
+            <p class="product-price">$65</p>
+
+            <button class="add-to-cart" type="button">
+              ADD TO CART
+            </button>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <span class="logo">PET & HOME</span>
+        <p>
+          Thoughtful pet accessories<br>
+          for home and beyond.
+        </p>
+      </div>
+
+      <nav class="footer-column">
+        <h2>Shop</h2>
+
+        <ul>
+          <li><a href="sleep.html">Sleep</a></li>
+          <li><a href="travel.html">Travel</a></li>
+          <li><a href="eat.html">Eat</a></li>
+          <li>Play</li>
+        </ul>
+      </nav>
+
+      <nav class="footer-column">
+        <h2>Help</h2>
+
+        <ul>
+          <li>About & Contact</li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-newsletter">
+        <h2>Stay in touch</h2>
+        <p>Get the latest updates and offers from PET & HOME.</p>
+
+        <form class="newsletter-form" method="post">
+          <label for="newsletter-email">Your email address</label>
+
+          <div class="newsletter-fields">
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="Your email address"
+              required
+            >
+
+            <button type="submit" disabled>Sign up</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>
