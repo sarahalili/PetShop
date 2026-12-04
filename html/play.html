@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PET & HOME | Play</title>
+
+  <link rel="stylesheet" href="../css/play.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+</head>
+
+<body>
+  <header class="menu-header">
+    <div class="menu-content">
+      <span class="menu-logo">PET & HOME</span>
+
+      <nav>
+        <ul class="menu-links">
+          <li><a href="home.html">Home</a></li>
+          <li class="active">Shop</li>
+          <li>About & Contact</li>
+        </ul>
+      </nav>
+
+      <div class="menu-actions">
+        <a href="login.html">Account</a>
+        <span>Cart (0)</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="play-hero">
+      <div class="play-hero-inner">
+        <p class="play-breadcrumb">
+          <a href="home.html">Home</a>>Play
+        </p>
+
+        <div class="play-hero-text">
+          <h1>Play</h1>
+          <p>Thoughtful toys for curious paws and everyday fun.</p>
+        </div>
+      </div>
+    </section>
+    <section class="most-loved">
+      <div class="container">
+        <div class="play-controls">
+          <div class="play-filters">
+            <button type="button" class="filter-active">ALL</button>
+            <button type="button">CHEW TOYS</button>
+            <button type="button">TUG TOYS</button>
+            <button type="button">ROPE TOYS</button>
+          </div>
+
+          <div class="play-sort">
+            <label for="sort-play-products">Sort by</label>
+
+            <select id="sort-play-products" name="sort-play-products">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: Low to high</option>
+              <option value="price-high">Price: High to low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <img
+              src="../images/play-bone.jfif"
+              alt="Olive green rubber bone toy"
+            >
+
+            <h3>Olive Chew Bone</h3>
+            <p class="product-description">
+              Made for little moments of play
+            </p>
+            <p class="product-price">$18</p>
+
+            <button class="add-to-cart" type="button">
+              ADD TO CART
+            </button>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="../images/play-tug-toy.jfif"
+              alt="Taupe fabric tug toy with olive rope handles and a cream paw print"
+            >
+
+            <h3>Paw Tug Toy</h3>
+            <p class="product-description">
+              For a friendly game of tug
+            </p>
+            <p class="product-price">$24</p>
+
+            <button class="add-to-cart" type="button">
+              ADD TO CART
+            </button>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="../images/play-rope-ball.jfif"
+              alt="Cream and olive braided rope ball with a loop handle"
+            >
+
+            <h3>Rope Ball Toy</h3>
+            <p class="product-description">
+              A simple favourite for active paws
+            </p>
+            <p class="product-price">$16</p>
+
+            <button class="add-to-cart" type="button">
+              ADD TO CART
+            </button>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <span class="logo">PET & HOME</span>
+        <p>
+          Thoughtful pet accessories<br>
+          for home and beyond.
+        </p>
+      </div>
+
+      <nav class="footer-column">
+        <h2>Shop</h2>
+
+        <ul>
+          <li><a href="sleep.html">Sleep</a></li>
+          <li><a href="travel.html">Travel</a></li>
+          <li><a href="eat.html">Eat</a></li>
+          <li><a href="play.html">Play</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-column">
+        <h2>Help</h2>
+
+        <ul>
+          <li>About & Contact</li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-newsletter">
+        <h2>Stay in touch</h2>
+        <p>Get the latest updates and offers from PET & HOME.</p>
+
+        <form class="newsletter-form" method="post">
+          <label for="newsletter-email">Your email address</label>
+
+          <div class="newsletter-fields">
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="Your email address"
+              required
+            >
+            <button type="submit" disabled>Sign up</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
