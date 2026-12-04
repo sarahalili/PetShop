@@ -91,7 +91,10 @@ a {
 }
 .product-card {
   flex: 1;
+  display: flex;
+  flex-direction: column;
 }
+
 .product-wide {
   flex: 2;
 }
@@ -119,8 +122,8 @@ a {
 }
 .add-to-cart {
   width: 100%;
-  height: 45px;
-  margin-top: 15px;
+  height: 50px;
+  margin-top: auto;
   background-color: #20120e;
   color: white;
   border: none;
@@ -222,10 +225,10 @@ a {
       rgba(0, 0, 0, 0.1),
       rgba(0, 0, 0, 0.65)
     ),
-    url("../images/about-dog.jfif");
+    url("../images/about-us.png");
 
   background-size: cover;
-  background-position: center;
+  background-position: center 20%;
   background-repeat: no-repeat;
 }
 
@@ -288,4 +291,22 @@ a {
   color: #5c602c;
   font-size: 16px;
   text-decoration: underline;
+}
+.hero-btn {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 14px 32px;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
+  font-family: inherit;  
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: white;
+  color: #20120e;
 }

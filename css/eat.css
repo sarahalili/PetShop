@@ -74,23 +74,24 @@ select {
   margin: 0 auto;
   padding: 0;
 }
-
 .most-loved .product-grid {
   display: flex;
-  align-items: flex-start;
+  align-items: stretch;   
   gap: 20px;
 }
 
 .most-loved .product-card {
   flex: 1;
   min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 
 .most-loved .product-card img {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: none;
+  height: 470px;        
+  object-fit: cover;
 }
 
 .most-loved .product-card h3 {
@@ -251,4 +252,14 @@ select {
   .eat-filters button {
     min-width: 100px;
   }
+}
+.most-loved .product-card .product-price {
+  margin-top: auto;      
+  padding-top: 12px;
+}
+
+.most-loved .product-card .add-to-cart {
+  margin-top: 15px;
+  height: 44px;
+  flex-shrink: 0;
 }
