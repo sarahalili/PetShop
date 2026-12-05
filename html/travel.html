@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel | PET & HOME</title>
+  <link rel="stylesheet" href="../css/travel.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+</head>
+<body class="travel-page">
+  <header class="menu-header">
+    <div class="menu-content">
+      <span class="menu-logo">PET & HOME</span>
+      <nav>
+        <ul class="menu-links">
+          <li><a href="home.html">Home</a></li>
+          <li class="active">Shop</li>
+          <li>About & Contact</li>
+        </ul>
+      </nav>
+      <div class="menu-actions">
+        <span>Account</span>
+        <span>Cart (0)</span>
+      </div>
+
+    </div>
+  </header>
+  <main class="main-content">
+    <section class="travel-hero">
+      <div class="travel-container hero-layout">
+        <p class="breadcrumb">
+          <a href="home.html">Home</a> › Travel
+        </p>
+        <div class="hero-text">
+          <h1>Travel</h1>
+          <p>
+            For the roads, rooms, and small pauses in between.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="travel-catalog">
+      <div class="travel-container">
+        <div class="product-options">
+          <div class="product-filters">
+            <button type="button" class="active-filter">ALL</button>
+            <button type="button">TRAVEL BEDS</button>
+            <button type="button">BLANKETS</button>
+            <button type="button">CARRIERS</button>
+            <button type="button">ON THE GO</button>
+          </div>
+          <div class="product-sorting">
+            <label for="sort-products">Sort by</label>
+            <select id="sort-products" name="sort-products">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: Low to high</option>
+              <option value="price-high">Price: High to low</option>
+            </select>
+          </div>
+        </div>
+        <div class="product-row">
+          <article class="product">
+            <img
+              src="../images/travel-blanket.png"
+              alt="Folded beige travel blanket"
+            >
+            <h2>Travel Blanket</h2>
+            <p class="product-description">
+              For softer stops along the way
+            </p>
+            <p class="product-price">$80</p>
+            <button type="button" class="add-to-cart">
+              ADD TO CART
+            </button>
+          </article>
+          <article class="product">
+            <img
+              src="../images/travel-bottle.png"
+              alt="Portable dog water bottle"
+            >
+
+            <h2>Still Water Bottle</h2>
+
+            <p class="product-description">
+              For long roads and slow arrivals
+            </p>
+
+            <p class="product-price">$55</p>
+
+            <button type="button" class="add-to-cart">
+              ADD TO CART
+            </button>
+          </article>
+
+
+          <article class="product">
+            <img
+              src="../images/travel-nest-bed.png"
+              alt="Dog on a terracotta travel bed"
+            >
+            <h2>Nest Travel Bed</h2>
+            <p class="product-description">
+              For settling in, wherever you are
+            </p>
+            <p class="product-price">$185</p>
+            <button type="button" class="add-to-cart">
+              ADD TO CART
+            </button>
+          </article>
+        </div>
+        <div class="product-row">
+          <article class="product product-wide">
+            <img
+              src="../images/travel-rover-bed.png"
+              alt="Golden retriever sleeping on a portable travel mat"
+            >
+            <h2>Rover Travel Bed</h2>
+            <p class="product-description">
+              For the miles in between
+            </p>
+            <p class="product-price">$165</p>
+            <button type="button" class="add-to-cart">
+              ADD TO CART
+            </button>
+          </article>
+          <article class="product">
+            <img
+              src="../images/travel-carrier.png"
+              alt="Olive green pet carrier"
+            >
+            <h2>Harbor Carrier</h2>
+            <p class="product-description">
+              A softer way to travel together
+            </p>
+            <p class="product-price">$280</p>
+            <button type="button" class="add-to-cart">
+              ADD TO CART
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo">PET & HOME</span>
+        <p>
+          Thoughtful pet accessories<br>
+          for home and beyond.
+        </p>
+      </div>
+      <nav class="footer-column">
+        <h2>Shop</h2>
+        <ul>
+          <li>Sleep</li>
+          <li>Travel</li>
+          <li>Eat</li>
+          <li>Play</li>
+        </ul>
+      </nav>
+      <nav class="footer-column">
+        <h2>Help</h2>
+        <ul>
+          <li>About & Contact</li>
+          <li>Login</li>
+          <li>Register</li>
+        </ul>
+      </nav>
+      <div class="footer-newsletter">
+        <h2>Stay in touch</h2>
+        <p>Get the latest updates and offers from PET & HOME.</p>
+        <form class="newsletter-form" method="post">
+          <label for="newsletter-email">Your email address</label>
+          <div class="newsletter-fields">
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="Your email address"
+              required
+            >
+            <button type="submit" disabled>Sign up</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
