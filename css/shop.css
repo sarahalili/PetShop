@@ -1,0 +1,38 @@
+main .most-loved {
+     padding-top: 30px; 
+}
+.most-loved .product-card img { 
+    object-fit: cover; 
+}
+.most-loved .product-card h3 a { 
+    color: inherit; 
+    text-decoration: none; 
+}
+.shop-title { 
+    padding: 48px 20px 0; 
+    text-align: center; 
+}
+.shop-title h1 { 
+    margin: 0 0 8px; 
+    font-size: 48px; 
+    font-weight: 400; 
+}
+.shop-title p { 
+    margin: 0; 
+    font-size: 17px; 
+    color: #80766d; 
+}
+
+.most-loved .product-card { 
+    display: flex; 
+    flex-direction: column;
+ }
+.most-loved .add-to-cart { 
+    font-family: Arial, sans-serif; 
+    cursor: pointer; 
+}
+@media (max-width: 768px) {
+  .most-loved .product-card {
+    width: 100%;
+  }
+}
