@@ -10,7 +10,7 @@
   flex-direction: column;
   background: white;
   color: #20120e;
-  font-family: Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
 }
 
 a {
@@ -79,7 +79,7 @@ select {
 
 .hero-text h1 {
   margin-bottom: 12px;
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 52px;
   font-weight: normal;
   text-shadow: 0 1px 5px #20120e;
@@ -180,7 +180,7 @@ select {
 .product h2 {
   margin-top: 15px;
   margin-bottom: 5px;
-  font-family: Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 14px;
   font-weight: 600;
   line-height: 1.4;
@@ -195,7 +195,7 @@ select {
 .product-price {
   margin-top: 12px;
   margin-bottom: 20px;
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 16px;
 }
 

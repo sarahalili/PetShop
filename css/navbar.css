@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap");
 .menu-header,
 .menu-header * {
   box-sizing: border-box;
@@ -7,7 +8,7 @@
   width: 100%;
   background: #20120e;
   color: #fffaf0;
-  font-family: Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
   font-weight: normal;
   line-height: 1.5;
 }
@@ -25,7 +26,7 @@
 }
 
 .menu-logo {
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 26px;
   font-weight: normal;
   white-space: nowrap;
@@ -66,7 +67,7 @@
   padding: 40px 0;
   background-color: #20120e;
   color: white;
-  font-family: Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 14px;
   line-height: 1.5;
   text-align: left;
@@ -90,7 +91,7 @@
 
 .site-footer .footer-brand .logo {
   display: block;
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 28px;
   font-weight: normal;
   line-height: 1.2;
@@ -105,9 +106,6 @@
 .site-footer .footer-brand p {
   margin-top: 16px;
 }
-
-/* KOLONAT SHOP DHE HELP */
-
 .site-footer .footer-column {
   width: 14%;
 }
@@ -169,8 +167,7 @@
   border-radius: 0;
   background-color: #f8f1e6;
   color: #352015;
-
-  font-family: Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 14px;
 }
 
@@ -183,7 +180,6 @@
   border-radius: 0;
   background-color: #20120e;
   color: white;
-
-  font-family: Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 14px;
 }

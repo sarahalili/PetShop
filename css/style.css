@@ -4,7 +4,7 @@
 
 body {
   margin: 0;
-  font-family: "DM Sans", Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
   color: #352015;
   background-color: white;
 }
@@ -105,7 +105,7 @@ a {
   background-color: #f1efeb;
 }
 .product-card h3 {
-  font-family: Arial, sans-serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 14px;
   margin-top: 15px;
   margin-bottom: 5px;
@@ -116,7 +116,7 @@ a {
   margin: 0;
 }
 .product-price {
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 16px;
   margin-top: 15px;
 }
@@ -180,7 +180,7 @@ a {
 }
 
 .categories .category-card:nth-child(4) {
-  background-image: url("../images/category-play.jfif");
+  background-image: url("../images/category-playy.png");
 }
 .categories .category-note {
   width: 100%;
@@ -193,7 +193,7 @@ a {
   width: 100%;
   margin: 208px 0 0;
 
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 38px;
   font-weight: normal;
   line-height: normal;
@@ -255,7 +255,7 @@ a {
   max-width: 45%;
   margin: 0;
   padding: 0;
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   color: white;
 }
 
@@ -276,7 +276,7 @@ a {
 .about-content h2 {
   margin: 0 0 15px;
 
-  font-family: Georgia, serif;
+  font-family: "Lora", Georgia, serif;
   font-size: 36px;
   font-weight: normal;
 }
