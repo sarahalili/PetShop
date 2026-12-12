@@ -1,0 +1,421 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: white;
+  color: #20120e;
+  font-family: "Lora", Georgia, serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+.container {
+  width: 90%;
+  max-width: 1440px;
+  margin: auto;
+}
+
+.about-container {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+  color: #616248;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+.about-hero {
+  display: flex;
+  min-height: 560px;
+  background-color: #f8f1e6;
+  color: #20120e;
+}
+
+.about-hero-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 28px 8% 72px 10%;
+}
+
+.about-breadcrumb {
+  margin: 0;
+  font-size: 12px;
+  color: #6b6158;
+}
+
+.about-breadcrumb a:hover {
+  color: #20120e;
+}
+
+.about-hero-text h1 {
+  margin: 0 0 20px;
+  font-family: "Lora", Georgia, serif;
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.hero-lead {
+  max-width: 420px;
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #4a3a30;
+}
+
+.hero-link {
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #20120e;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.hero-link:hover {
+  color: #616248;
+  border-bottom-color: #616248;
+}
+
+.about-hero-image {
+  flex: 1;
+}
+
+.about-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 60% 20%;
+}
+.about-intro {
+  padding: 110px 0;
+  background-color: white;
+}
+
+.about-intro-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 90px;
+}
+
+.intro-heading,
+.intro-body {
+  flex: 1;
+}
+
+.intro-heading h2 {
+  margin: 0;
+  font-family: "Lora", Georgia, serif;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.intro-body p {
+  margin: 0 0 20px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #4a3a30;
+}
+
+.intro-body p:first-child {
+  font-size: 22px;
+  line-height: 1.6;
+  color: #20120e;
+}
+.about-values {
+  padding: 100px 0;
+  background-color: #f8f1e6;
+}
+.values-heading {
+  margin-bottom: 56px;
+  text-align: center;
+}
+.values-heading h2 {
+  margin: 0;
+  font-family: "Lora", Georgia, serif;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.value-list {
+  display: flex;
+  gap: 24px;
+}
+
+.value-card {
+  flex: 1;
+  padding: 40px 32px;
+  border: 1px solid #d7c6b5;
+  border-top: 4px solid #616248;
+  background-color: white;
+  box-shadow: 0 6px 18px rgba(32, 18, 14, 0.08);
+  transition: background-color 0.3s;
+}
+
+.value-number {
+  display: block;
+  width: 52px;
+  height: 52px;
+  line-height: 50px;
+  margin-bottom: 24px;
+  border: 1px solid #616248;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: #616248;
+}
+
+.value-card h3 {
+  margin: 0 0 12px;
+  font-family: "Lora", Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+}
+
+.value-card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4a3a30;
+}
+.value-card:hover {
+  background-color: #20120e;
+}
+
+.value-card:hover h3 {
+  color: white;
+}
+
+.value-card:hover p {
+  color: #e6d9c8;
+}
+
+.value-card:hover .value-number {
+  border-color: #dfbd98;
+  color: #dfbd98;
+}
+.contact-section {
+  padding: 100px 0;
+  background-color: white;
+}
+
+.contact-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 80px;
+}
+
+.contact-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-text h2 {
+  margin: 0 0 16px;
+  font-family: "Lora", Georgia, serif;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.contact-text p {
+  margin: 0 0 30px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #4a3a30;
+}
+
+.contact-details {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-details li {
+  padding: 14px 0;
+  border-top: 1px solid #d7c6b5;
+  font-size: 15px;
+}
+
+.contact-details li:last-child {
+  border-bottom: 1px solid #d7c6b5;
+}
+
+.contact-details span {
+  display: inline-block;
+  width: 90px;
+  color: #6b6158;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.contact-form {
+  flex: 1;
+  min-width: 0;
+  padding: 40px;
+  background-color: #f8f1e6;
+}
+
+.contact-field {
+  margin-bottom: 18px;
+}
+
+.contact-field label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #bbaa98;
+  border-radius: 0;
+  background-color: white;
+  color: #20120e;
+}
+
+.contact-field input,
+.contact-field select {
+  min-height: 44px;
+}
+
+.contact-field textarea {
+  min-height: 140px;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+  outline: 2px solid #616248;
+}
+
+.contact-button {
+  width: 100%;
+  height: 44px;
+  border: 0;
+  background-color: #20120e;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.contact-button:hover {
+  background-color: #3a2014;
+}
+
+.form-status {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid #616248;
+  background-color: white;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #20120e;
+}
+
+.form-status[hidden] {
+  display: none;
+}
+
+.contact-field select {
+  cursor: pointer;
+}
+@media (max-width: 800px) {
+  .about-hero {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .about-hero-image {
+    order: 1;
+    flex: none;
+    height: 360px;
+  }
+
+  .about-hero-text {
+    flex: none;
+  }
+
+  .about-hero-text {
+    order: 2;
+    gap: 40px;
+    padding: 28px 6% 56px;
+  }
+
+  .about-hero-text h1 {
+    font-size: 44px;
+  }
+
+  .about-intro {
+    padding: 60px 0;
+  }
+
+  .about-intro-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+
+  .intro-heading,
+  .intro-body {
+    flex: none;
+  }
+
+  .intro-heading h2 {
+    font-size: 32px;
+  }
+
+  .value-list,
+  .contact-layout {
+    flex-direction: column;
+  }
+
+  .contact-text,
+  .contact-form {
+    flex: none;
+    width: 100%;
+  }
+
+  .contact-layout {
+    gap: 36px;
+  }
+}
+@media (max-width: 480px) {
+  .about-hero-text h1 {
+    font-size: 36px;
+  }
+
+  .about-values,
+  .contact-section {
+    padding: 45px 0;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+}
