@@ -17,14 +17,14 @@
     <nav>
       <ul class="menu-links">
         <li class="active"><a href="home.html">Home</a></li>
-        <li>Shop</li>
-        <li>About & Contact</li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="ourworld.html">Our World</a></li>
       </ul>
     </nav>
 
     <div class="menu-actions">
-      <span>Account</span>
-      <span>Cart (0)</span>
+       <a href="login.html">Account</a>
+        <a href="cart.html">Cart()</a>
     </div>
 
   </div>
@@ -37,7 +37,7 @@
           Thoughtful, durable and comfortable pet accessories
           for life at home and on the go.
         </p>
-         <button type="button" class="hero-btn">EXPLORE MORE</button>
+         <button type="button" class="hero-btn" onclick="location.href='shop.html'">EXPLORE MORE</button>
       </div>
     </section>
     <section class="most-loved">
@@ -58,17 +58,19 @@
         <div class="product-grid">
 
           <article class="product-card">
-              <img src="../images/ceramic-bowl.png"
-                   alt="Brown ceramic bowl">
-              <h3>Hearth Ceramic Bowl</h3>
+     <a href="hearth-ceramic-bowl.html">
+         <img src="../images/ceramic-bowl.png"
+         alt="Brown ceramic bowl">
+    <h3>Hearth Ceramic Bowl</h3>
+  </a>
 
             <p class="product-description">For daily rituals</p>
             <p class="product-price">$80</p>
 
-            <button class="add-to-cart" type="button">
-              ADD TO CART
-            </button>
-          </article>
+          <button class="add-to-cart" type="button">
+            ADD TO CART
+          </button>
+       </article>
 
           <article class="product-card product-wide">
               <img src="../images/olive-dog-bed.png"
@@ -151,6 +153,8 @@
         <div class="about-image">
           <img
             src="../images/about-us.png"
+            alt="A woman spending a quiet moment with her dog"
+            loading="lazy"
           >
         </div>
 
@@ -165,7 +169,7 @@
             comfortable, enjoyable and connected.
           </p>
 
-          <a href="about.html" class="text-link">
+          <a href="ourworld.html" class="text-link">
             About us <span aria-hidden="true">→</span>
           </a>
         </div>

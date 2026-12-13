@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | PET &amp; HOME</title>
+  <link rel="stylesheet" href="../css/checkout.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+</head>
+<body>
+  <header class="menu-header">
+  <div class="menu-content">
+    <span class="menu-logo">PET & HOME</span>
+
+    <nav>
+      <ul class="menu-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="ourworld.html">Our World</a></li>
+      </ul>
+    </nav>
+
+    <div class="menu-actions">
+      <a href="login.html">Account</a>
+      <a href="cart.html">Cart (0)</a>
+    </div>
+  </div>
+</header>
+
+  <main class="checkout">
+    <form class="checkout-form">
+      <div class="checkout-title">
+        <h1>Checkout</h1>
+        <a href="login.html" class="btn">LOG IN</a>
+      </div>
+
+      <h2>Contact information</h2>
+      <div class="fields">
+        <input type="text" placeholder="First name" aria-label="First name" autocomplete="given-name" required>
+        <input type="text" placeholder="Last name" aria-label="Last name" autocomplete="family-name" required>
+        <input type="tel" placeholder="Phone" aria-label="Phone" class="half" autocomplete="tel" required>
+        <input type="email" placeholder="E-mail" aria-label="E-mail" class="half" autocomplete="email" required>
+      </div>
+
+      <h2>Shipping address</h2>
+      <div class="fields">
+        <input type="text" placeholder="Country" aria-label="Country" class="half" required>
+        <input type="text" placeholder="City" aria-label="City" class="half" required>
+        <input type="text" placeholder="State" aria-label="State" class="half" required>
+        <input type="text" placeholder="ZIP code" aria-label="ZIP code" class="half" required>
+        <input type="text" placeholder="Address" aria-label="Address" required>
+        <textarea rows="4" placeholder="Comment on the order" aria-label="Comment on the order"></textarea>
+      </div>
+
+      <label class="option"><input type="radio" name="shipping" checked> Standard shipping (3-5 days) <span>Free</span></label>
+      <label class="option"><input type="radio" name="shipping"> Express shipping (1-2 days) <span>$30</span></label>
+
+      <h2>Payment methods</h2>
+      <label class="option"><input type="radio" name="payment"> PayPal</label>
+      <label class="option"><input type="radio" name="payment" checked> Credit card</label>
+      <div class="fields">
+        <input type="text" placeholder="Card number" aria-label="Card number" required>
+        <input type="text" placeholder="Expiration date (MM/YY)" aria-label="Expiration date (MM/YY)" class="half" required>
+        <input type="text" placeholder="Security code" aria-label="Security code" class="half" required>
+        <input type="text" placeholder="Name on card" aria-label="Name on card" required>
+      </div>
+      <label class="option"><input type="checkbox"> Save payment details</label>
+    </form>
+
+    <section class="order">
+      <h1>Your order</h1>
+      <article class="order-item">
+        <img src="../images/travel-blanket.png" alt="Travel Blanket">
+        <div><h3>Travel Blanket</h3><p>Quantity: 1</p></div>
+        <strong>$80</strong>
+      </article>
+      <article class="order-item">
+        <img src="../images/travel-bottle.png" alt="Still Water Bottle">
+        <div><h3>Still Water Bottle</h3><p>Quantity: 1</p></div>
+        <strong>$55</strong>
+      </article>
+
+      <div class="discount">
+        <input type="text" placeholder="Discount code or gift card" aria-label="Discount code">
+        <button type="button" class="btn">APPLY</button>
+      </div>
+      <p class="line">Order: <span>$135</span></p>
+      <p class="line">Shipping: <span>Free</span></p>
+      <p class="line total">TOTAL <span>$135</span></p>
+      <button type="button" class="btn pay">PAY NOW</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <span class="logo">PET & HOME</span>
+
+      <p>
+        Thoughtful pet accessories<br>
+        for home and beyond.
+      </p>
+    </div>
+
+    <nav class="footer-column">
+      <h2>Shop</h2>
+
+      <ul>
+        <li><a href="sleep.html">Sleep</a></li>
+        <li><a href="travel.html">Travel</a></li>
+        <li><a href="eat.html">Eat</a></li>
+        <li><a href="play.html">Play</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-column">
+      <h2>Help</h2>
+
+      <ul>
+        <li><a href="about.html">About & Contact</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+    <div class="footer-newsletter">
+      <h2>Stay in touch</h2>
+      <p>Get the latest updates and offers from PET & HOME.</p>
+      <form class="newsletter-form" method="post">
+        <label for="newsletter-email">Your email address</label>
+
+        <div class="newsletter-fields">
+          <input
+            type="email"
+            id="newsletter-email"
+            name="email"
+            placeholder="Your email address"
+            required
+          >
+          <button type="submit" disabled>Sign up</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

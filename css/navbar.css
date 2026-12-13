@@ -183,3 +183,46 @@
   font-family: "Lora", Georgia, serif;
   font-size: 14px;
 }
+@media (max-width: 768px) {
+  .menu-content {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .site-footer .footer-brand,
+  .site-footer .footer-column,
+  .site-footer .footer-newsletter {
+    width: 100%;
+  }
+}@media (max-width: 600px) {
+  .menu {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "logo actions"
+      "links links";
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .menu-logo    { grid-area: logo; 
+    justify-self: start;
+     margin: 0; 
+     font-size: 22px; }
+  .menu-actions { 
+    grid-area: actions; 
+    display: flex; 
+    gap: 14px; 
+    margin: 0; 
+    font-size: 14px; }
+  .menu-links   { 
+    grid-area: links; 
+    display: flex; 
+    justify-content: center; 
+    gap: 24px; 
+    margin: 0; 
+    padding: 0; 
+    font-size: 15px; }
+}
