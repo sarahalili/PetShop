@@ -279,4 +279,34 @@ select {
   .auth-option input {
     margin-top: 2px;
   }
+}.password-field {
+  position: relative;
+}
+
+.password-field .form-input {
+  padding-right: 44px;
+}
+
+.eye {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.form-input::-ms-reveal {
+  display: none;
+}
+.eye.crossed::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  top: 50%;
+  height: 2px;
+  background: #20120e;
+  transform: rotate(45deg);
 }

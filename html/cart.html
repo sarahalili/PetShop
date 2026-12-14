@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping cart | PET & HOME</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+  <aside class="cart">
+    <header class="row cart-head">
+      <h1>Shopping cart</h1>
+      <a href="shop.html" class="close" aria-label="Close cart">&times;</a>
+    </header>
+
+    <article class="item">
+      <img src="../images/travel-blanket.png" alt="Travel Blanket">
+      <div class="info">
+        <div class="row"><h2>Travel Blanket</h2><strong>$80</strong></div>
+        <p>One size</p>
+        <div class="row bottom">
+          <div class="qty"><button type="button" aria-label="Decrease">-</button><span>1</span><button type="button" aria-label="Increase">+</button></div>
+          <button type="button" class="remove">Remove</button>
+        </div>
+      </div>
+    </article>
+    <article class="item">
+      <img src="../images/travel-bottle.png" alt="Still Water Bottle">
+      <div class="info">
+        <div class="row"><h2>Still Water Bottle</h2><strong>$55</strong></div>
+        <p>One size</p>
+        <div class="row bottom">
+          <div class="qty"><button type="button" aria-label="Decrease">-</button><span>1</span><button type="button" aria-label="Increase">+</button></div>
+          <button type="button" class="remove">Remove</button>
+        </div>
+      </div>
+    </article>
+
+    <footer class="summary">
+      <p class="row"><span>Subtotal</span><strong>$135</strong></p>
+      <p class="note">Free shipping on orders over $300<br>Estimated delivery: 3-5 business days</p>
+      <a href="checkout.html" class="checkout-btn">GO TO CHECKOUT</a>
+    </footer>
+  </aside>
+</body>
+</html>
